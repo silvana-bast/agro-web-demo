@@ -1,5 +1,7 @@
 # AgroDemo: sitio web para una consultora agronómica
 
+**[Ver la página en vivo](https://silvana-bast.github.io/agro-web-demo/)**
+
 Sitio informativo y adaptable a celulares, basado en un proyecto para una consultora de la Región de Coquimbo, Chile.
 
 > Proyecto de demostración con nombre y datos de contacto ficticios.
@@ -18,7 +20,7 @@ Sitio informativo y adaptable a celulares, basado en un proyecto para una consul
 - HTML5
 - CSS3 (Grid, Flexbox y variables)
 - JavaScript, sin frameworks
-- Cloudflare Workers para la publicación
+- GitHub Pages y Cloudflare Workers para la publicación
 
 ## Estructura
 
@@ -29,7 +31,7 @@ Sitio informativo y adaptable a celulares, basado en un proyecto para una consul
 │   ├── convocatorias.js   # Datos del panel
 │   └── main.js            # Lógica e interacción
 ├── img/
-└── _headers               # Cabeceras de seguridad
+└── _headers               # Cabeceras de seguridad (se aplican en Cloudflare)
 ```
 
 ## Cómo ejecutarlo
